@@ -1,0 +1,714 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Himalayan Everest Insurance Company</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f8fc;
+    color: #26374a;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    background: #102b46;
+    color: white;
+    padding: 15px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #eeb641;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #eeb641;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #102b46,
+        #1769aa
+    );
+    color: white;
+    padding: 100px 0;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #eeb641;
+    color: #102b46;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* SECTION */
+
+section {
+    padding: 70px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 34px;
+    color: #102b46;
+    margin-bottom: 10px;
+}
+
+/* PRODUCTS */
+
+.products {
+    display: grid;
+    grid-template-columns:
+        repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 20px
+        rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card .icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    color: #1769aa;
+    margin-bottom: 12px;
+}
+
+.product-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.product-card button {
+    background: #1769aa;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* ABOUT */
+
+.about {
+    background: white;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-content h2 {
+    color: #102b46;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.about-image {
+    background: linear-gradient(
+        135deg,
+        #1769aa,
+        #102b46
+    );
+    min-height: 300px;
+    border-radius: 20px;
+    display: grid;
+    place-items: center;
+    color: white;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+/* WHY CHOOSE US */
+
+.why-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+    gap: 20px;
+}
+
+.why-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px
+        rgba(0,0,0,.05);
+}
+
+.why-card h3 {
+    color: #1769aa;
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+}
+
+.contact-info {
+    background: #102b46;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.contact-info h3 {
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+.contact-form {
+    background: #f5f8fc;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #d4dce5;
+    border-radius: 8px;
+}
+
+.contact-form textarea {
+    height: 120px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0b1d30;
+    color: white;
+    padding: 35px 0;
+    text-align: center;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+    .products {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .why-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .about-content,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+
+@media(max-width: 600px) {
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .products,
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+<div class="container header-content">
+
+<div class="logo">
+HIMALAYAN <span>EVEREST</span>
+INSURANCE
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#why">Why Us</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<h1>
+Protecting Your Future
+With Confidence
+</h1>
+
+<p>
+Welcome to Himalayan Everest Insurance Company.
+We provide non-life insurance solutions to protect
+your vehicles, property, marine cargo, machinery
+and engineering projects against covered risks.
+</p>
+
+<a href="#products" class="btn">
+Explore Our Products
+</a>
+
+</div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section id="products">
+<div class="container">
+
+<div class="section-title">
+<h2>Our Insurance Products</h2>
+<p>Reliable non-life insurance solutions</p>
+</div>
+
+<div class="products">
+
+<div class="product-card">
+<div class="icon">🚗</div>
+<h3>Motor Insurance</h3>
+<p>
+Protection for private vehicles,
+motorcycles and commercial vehicles
+against covered accidental damage
+and third-party liabilities.
+</p>
+<button onclick="showProduct('Motor Insurance')">
+Learn More
+</button>
+</div>
+
+<div class="product-card">
+<div class="icon">🚢</div>
+<h3>Marine Insurance</h3>
+<p>
+Protection for eligible goods
+transported through sea, air,
+road and rail against specified
+transit risks.
+</p>
+<button onclick="showProduct('Marine Insurance')">
+Learn More
+</button>
+</div>
+
+<div class="product-card">
+<div class="icon">🏗️</div>
+<h3>Engineering Insurance</h3>
+<p>
+Protection for construction
+projects, machinery, equipment,
+erection and engineering works
+against insured risks.
+</p>
+<button onclick="showProduct('Engineering Insurance')">
+Learn More
+</button>
+</div>
+
+<div class="product-card">
+<div class="icon">🏠</div>
+<h3>Property Insurance</h3>
+<p>
+Protection for residential and
+commercial buildings, furniture,
+stock and other eligible assets
+against covered property risks.
+</p>
+<button onclick="showProduct('Property Insurance')">
+Learn More
+</button>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+<div class="container about-content">
+
+<div>
+<h2>About Our Company</h2>
+
+<p>
+Himalayan Everest Insurance is presented
+here as a non-life insurance website concept
+designed to provide information about
+insurance products and services.
+</p>
+
+<p>
+Our objective is to help customers understand
+insurance protection and make informed
+decisions about managing financial risks.
+</p>
+
+<a href="#contact" class="btn">
+Contact Us
+</a>
+</div>
+
+<div class="about-image">
+HEI
+</div>
+
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section id="why">
+<div class="container">
+
+<div class="section-title">
+<h2>Why Choose Us?</h2>
+<p>Insurance information and customer support</p>
+</div>
+
+<div class="why-grid">
+
+<div class="why-card">
+<h3>Customer Service</h3>
+<p>Customer-focused enquiry assistance.</p>
+</div>
+
+<div class="why-card">
+<h3>Multiple Products</h3>
+<p>Solutions for different insurance needs.</p>
+</div>
+
+<div class="why-card">
+<h3>Risk Protection</h3>
+<p>Understand and manage covered risks.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+<div class="container">
+
+<div class="section-title">
+<h2>Contact Us</h2>
+<p>Get in touch with Himalayan Everest Insurance</p>
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-info">
+
+<h3>Office Information</h3>
+
+<p>
+<strong>Company:</strong>
+Himalayan Everest Insurance
+</p>
+
+<p>
+<strong>Location:</strong>
+Butwal, Nepal
+</p>
+
+<p>
+<strong>Email:</strong>
+butwal@hei.com.np
+</p>
+
+</div>
+
+<div class="contact-form">
+
+<form id="enquiryForm">
+
+<input
+type="text"
+id="name"
+placeholder="Full Name"
+required
+>
+
+<input
+type="email"
+id="email"
+placeholder="Email Address"
+required
+>
+
+<input
+type="tel"
+id="phone"
+placeholder="Phone Number"
+required
+>
+
+<select id="insurance" required>
+<option value="">
+Select Insurance Product
+</option>
+<option>Motor Insurance</option>
+<option>Marine Insurance</option>
+<option>Engineering Insurance</option>
+<option>Property Insurance</option>
+</select>
+
+<textarea
+id="message"
+placeholder="Write Your Message"
+required
+></textarea>
+
+<button type="submit" class="btn">
+Submit Enquiry
+</button>
+
+</form>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>HIMALAYAN EVEREST INSURANCE</h3>
+
+<p>Protecting What Matters</p>
+
+<p>Butwal, Nepal</p>
+
+<p>Email: butwal@hei.com.np</p>
+
+<p>
+Copyright © 2026 Himalayan Everest Insurance.
+</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function showProduct(product) {
+
+const details = {
+"Motor Insurance":
+"Motor insurance can provide cover for specified vehicle damage and third-party liability, subject to policy conditions.",
+
+"Marine Insurance":
+"Marine insurance can provide cover for eligible cargo during transportation against specified insured risks.",
+
+"Engineering Insurance":
+"Engineering insurance can provide cover for eligible construction projects, machinery and equipment.",
+
+"Property Insurance":
+"Property insurance can provide cover for eligible buildings, contents and business assets against insured perils."
+};
+
+alert(product + "\n\n" + details[product]);
+
+}
+
+</script>
+
+<!-- JQUERY -->
+
+<script>
+
+$(document).ready(function() {
+
+    $("#enquiryForm").submit(function(event) {
+
+        event.preventDefault();
+
+        let customerName =
+            $("#name").val();
+
+        let product =
+            $("#insurance").val();
+
+        alert(
+            "Thank you " +
+            customerName +
+            "! Your " +
+            product +
+            " enquiry has been validated."
+        );
+
+        this.reset();
+
+    });
+
+    $("nav a").click(function() {
+
+        $("nav a").css(
+            "color",
+            "white"
+        );
+
+        $(this).css(
+            "color",
+            "#eeb641"
+        );
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
